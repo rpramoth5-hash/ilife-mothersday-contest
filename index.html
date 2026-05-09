@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>She Cleaned Every Mess — ILIFE Robot Vacuum Giveaway 🤖🧹</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400;1,600&family=Caveat:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --orange: #E8601C;
+  --orange-dark: #C44D14;
+  --orange-soft: #F0915E;
+  --warm-cream: #FFF8F2;
+  --sand: #F5E6D8;
+  --white: #FFFFFF;
+  --ink: #1C1410;
+  --ink-mid: #3E342C;
+  --muted: #8A7D73;
+  --teal: #2D8F7B;
+  --teal-soft: #A8D8CC;
+  --border: rgba(232,96,28,0.1);
+  --card-shadow: 0 4px 24px rgba(0,0,0,0.04);
+}
+
+* { margin:0; padding:0; box-sizing:border-box; }
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: var(--warm-cream);
+  color: var(--ink);
+  overflow-x: hidden;
+}
+
+/* ── IG Banners ── */
+.ig-top, .ig-bottom {
+  background: var(--orange-dark);
+  text-align: center;
+  padding: .6rem 1rem;
+  font-size: .6rem;
+  font-weight: 600;
+  color: #f5d0b8;
+  letter-spacing: 1.8px;
+  text-transform: uppercase;
+}
+.ig-top a, .ig-bottom a {
+  color: #ffe8d6;
+  text-decoration: none;
+  transition: color .3s;
+}
+.ig-top a:hover, .ig-bottom a:hover { color: #fff; }
+
+/* ── Hero ── */
+.hero {
+  background: var(--white);
+  border-bottom: 1px solid var(--border);
+  padding: 4.5rem 2rem 3.5rem;
+  text-align: center;
+}
+.hero-badge {
+  display: inline-block;
+  background: var(--orange);
+  color: #fff;
+  padding: .35rem 1.2rem;
+  border-radius: 20px;
+  font-size: .6rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 1.5rem;
+}
+.hero h1 {
+  font-size: 2.2rem;
+  font-weight: 800;
+  line-height: 1.2;
+  color: var(--ink);
+  margin-bottom: .8rem;
+}
+.hero h1 em {
+  font-style: normal;
+  color: var(--orange);
+}
+.hero .sub {
+  font-size: .9rem;
+  font-weight: 400;
+  color: var(--ink-mid);
+  max-width: 460px;
+  margin: 0 auto;
+  line-height: 1.7;
+}
+.hero-emoji {
+  font-size: 3rem;
+  display: block;
+  margin: 1.5rem auto 0;
+  animation: vacuum-slide 4s ease-in-out infinite;
+}
+@keyframes vacuum-slide {
+  0%, 100% { transform: translateX(0) rotate(0deg); }
+  25% { transform: translateX(20px) rotate(5deg); }
+  75% { transform: translateX(-20px) rotate(-5deg); }
+}
+
+/* ── Container ── */
+.container {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+section { padding: 2.5rem 0; }
+
+/* ── Card base ── */
+.content-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 2rem 1.8rem;
+  box-shadow: var(--card-shadow);
+  margin-bottom: 1.5rem;
+}
+
+.section-label {
+  font-family: 'Caveat', cursive;
+  font-size: 1.1rem;
+  color: var(--orange);
+  margin-bottom: .5rem;
+}
+.section-title {
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+  color: var(--ink);
+}
+
+/* ── Story ── */
+.story-body {
+  font-size: .92rem;
+  line-height: 1.85;
+  color: var(--ink);
+  font-weight: 400;
+}
+.story-body p { margin-bottom: 1rem; }
+.story-body .highlight {
+  background: linear-gradient(to top, rgba(232,96,28,0.12) 40%, transparent 40%);
+  padding: 0 2px;
+  font-weight: 600;
+}
+.story-body .amma-says {
+  font-family: 'Caveat', cursive;
+  font-size: 1.15rem;
+  color: var(--orange);
+  font-weight: 600;
+}
+.story-footer {
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px dashed var(--border);
+  font-family: 'Caveat', cursive;
+  font-size: .95rem;
+  color: var(--muted);
+  text-align: right;
+}
+
+/* ── Mess Timeline ── */
+.timeline {
+  display: grid;
+  gap: 1rem;
+}
+.timeline-item {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1.2rem 1.4rem;
+  box-shadow: var(--card-shadow);
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+}
+.timeline-age {
+  background: var(--orange);
+  color: #fff;
+  border-radius: 10px;
+  padding: .3rem .7rem;
+  font-size: .65rem;
+  font-weight: 700;
+  white-space: nowrap;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+.timeline-content {
+  flex: 1;
+}
+.timeline-mess {
+  font-size: .88rem;
+  font-weight: 600;
+  color: var(--ink);
+  margin-bottom: .3rem;
+}
+.timeline-reaction {
+  font-size: .82rem;
+  color: var(--ink-mid);
+  line-height: 1.6;
+}
+.timeline-reaction .quote {
+  font-family: 'Caveat', cursive;
+  font-size: .95rem;
+  color: var(--orange);
+  font-weight: 600;
+}
+
+/* ── Comment ── */
+.comment-section {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: var(--card-shadow);
+}
+.comment-header {
+  background: #FFF0E6;
+  padding: 1rem 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: .8rem;
+  border-bottom: 1px solid var(--border);
+}
+.comment-avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: var(--orange);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: .8rem;
+  font-weight: 700;
+  color: #fff;
+}
+.comment-user {
+  font-weight: 700;
+  font-size: .85rem;
+  color: var(--ink);
+}
+.comment-badge {
+  font-size: .6rem;
+  color: var(--orange-dark);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-left: auto;
+  background: rgba(232,96,28,0.08);
+  padding: .2rem .6rem;
+  border-radius: 8px;
+  font-weight: 700;
+}
+.comment-body {
+  padding: 1.5rem 1.8rem;
+  font-size: .92rem;
+  line-height: 1.8;
+  color: var(--ink);
+}
+.comment-body .tag {
+  color: var(--orange-dark);
+  font-weight: 700;
+}
+.comment-hashtags {
+  padding: 0 1.8rem 1.5rem;
+  font-size: .8rem;
+  color: var(--orange);
+  font-weight: 600;
+  line-height: 1.8;
+}
+
+/* ── CTA ── */
+.cta-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 2.5rem 2rem;
+  text-align: center;
+  box-shadow: var(--card-shadow);
+}
+.cta-card h2 {
+  font-size: 1.35rem;
+  font-weight: 700;
+  margin-bottom: .8rem;
+  color: var(--ink);
+}
+.cta-card p {
+  font-size: .88rem;
+  color: var(--ink-mid);
+  max-width: 420px;
+  margin: 0 auto 1.5rem;
+  line-height: 1.6;
+}
+.cta-btn {
+  display: inline-block;
+  background: var(--orange);
+  color: #fff;
+  padding: .85rem 2.4rem;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: .85rem;
+  letter-spacing: .5px;
+  transition: transform .3s, box-shadow .3s;
+  box-shadow: 0 4px 20px rgba(232,96,28,0.25);
+}
+.cta-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 30px rgba(232,96,28,0.35);
+}
+.cta-sub {
+  margin-top: 1rem;
+  font-size: .72rem;
+  color: var(--muted);
+}
+
+/* ── Divider ── */
+.divider {
+  text-align: center;
+  padding: 1rem 0;
+  font-size: .9rem;
+  color: var(--orange-soft);
+  letter-spacing: 14px;
+}
+
+/* ── Footer ── */
+.footer-main {
+  text-align: center;
+  padding: 2rem 1rem;
+  background: var(--white);
+  border-top: 1px solid var(--border);
+}
+.footer-main .ig-link {
+  color: var(--orange);
+  text-decoration: none;
+  font-weight: 700;
+  font-size: .9rem;
+}
+.footer-main .made {
+  font-size: .65rem;
+  color: var(--muted);
+  margin-top: .4rem;
+  letter-spacing: .5px;
+}
+
+/* ── Reveals ── */
+.reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity .7s ease, transform .7s ease;
+}
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (max-width: 480px) {
+  .hero h1 { font-size: 1.85rem; }
+  .hero { padding: 3.5rem 1.5rem 2.5rem; }
+  .content-card { padding: 1.5rem 1.3rem; }
+  .comment-body { padding: 1.2rem 1.3rem; }
+}
+</style>
+</head>
+<body>
+
+<!-- IG Top -->
+<div class="ig-top">📸 Entry by <a href="https://instagram.com/ink__and__papers" target="_blank">@ink__and__papers</a> — ILIFE Robot Vacuum Giveaway</div>
+
+<!-- ═══ HERO ═══ -->
+<section class="hero">
+  <span class="hero-badge">🧹 Mother's Day Giveaway</span>
+  <h1>She Cleaned <em>Every</em> Mess<br>I Ever Made</h1>
+  <p class="sub">She cleaned up every mess you ever made — now it's time to return the favour. Here's my craziest memory with Amma, and why she deserves a home that cleans itself. My entry for <strong>@ilife.india</strong>.</p>
+  <span class="hero-emoji">🤖</span>
+</section>
+
+<div class="container">
+
+  <div class="divider reveal">● ● ●</div>
+
+  <!-- ═══ THE STORY ═══ -->
+  <section class="reveal">
+    <span class="section-label">🫣 The craziest memory</span>
+
+    <div class="content-card">
+      <div class="story-body">
+        <p>The year is 2004. I'm 10 years old. It's a Saturday afternoon, and Amma has just finished mopping the entire house — <span class="highlight">every single room, the hall, the kitchen, the pooja room</span> — the full Chennai deep-clean.</p>
+
+        <p>She goes to take a bath. A well-deserved 20-minute break.</p>
+
+        <p>In those 20 minutes, I decide it's the perfect time to <span class="highlight">make "chocolate milk" for the first time</span>. By myself. Without supervision. Without fear.</p>
+
+        <p>What happened next was not cooking. It was a crime scene. 🫠</p>
+
+        <p>Bournvita powder — everywhere. On the counter, on the floor, inside the gas burner somehow. Milk — boiled over because I forgot to watch it. The steel tumbler slipped and rolled under the fridge. There was a sticky brown trail from the kitchen to the hall because I walked through the spill <em>with wet feet</em>.</p>
+
+        <p>Amma came out, hair still wet, saw the kitchen, saw the hall, saw me standing there holding a half-empty tumbler with a guilty face, and said:</p>
+
+        <p><span class="amma-says">"Did a cow fight a chocolate factory in my kitchen?"</span> 🐄🍫</p>
+
+        <p>She didn't yell. She just looked at the mopped floor — her fresh, clean, beautiful mopped floor — now covered in Bournvita footprints, and took a deep breath. Then she cleaned it all up. Again. <span class="highlight">Without a single complaint.</span></p>
+
+        <p>She re-mopped the entire house. After already mopping it once. Because of me.</p>
+
+        <p>That's what moms do. They clean up every mess — literal and metaphorical — and never once send you an invoice for it.</p>
+      </div>
+      <div class="story-footer">— The Great Bournvita Disaster, Chennai, circa 2004 🍫</div>
+    </div>
+  </section>
+
+  <div class="divider reveal">● ● ●</div>
+
+  <!-- ═══ MESS TIMELINE ═══ -->
+  <section class="reveal">
+    <span class="section-label">📅 The Full Record</span>
+    <h2 class="section-title">A Timeline of Messes Amma Cleaned Without Complaint</h2>
+
+    <div class="timeline">
+      <div class="timeline-item reveal">
+        <span class="timeline-age">Age 6</span>
+        <div class="timeline-content">
+          <div class="timeline-mess">🖍️ Drew on the bedroom wall with permanent marker</div>
+          <div class="timeline-reaction">She scrubbed it with coconut oil for 45 minutes. <span class="quote">"Picasso also started somewhere, I suppose."</span></div>
+        </div>
+      </div>
+
+      <div class="timeline-item reveal">
+        <span class="timeline-age">Age 10</span>
+        <div class="timeline-content">
+          <div class="timeline-mess">🍫 The Great Bournvita Disaster (see above)</div>
+          <div class="timeline-reaction">Re-mopped the entire house. <span class="quote">"Did a cow fight a chocolate factory in my kitchen?"</span></div>
+        </div>
+      </div>
+
+      <div class="timeline-item reveal">
+        <span class="timeline-age">Age 14</span>
+        <div class="timeline-content">
+          <div class="timeline-mess">🧪 "Science experiment" that turned the bathroom yellow</div>
+          <div class="timeline-reaction">Didn't ask what the experiment was. Just cleaned. <span class="quote">"Next time, do your experiments outside. We have a terrace."</span></div>
+        </div>
+      </div>
+
+      <div class="timeline-item reveal">
+        <span class="timeline-age">Age 22</span>
+        <div class="timeline-content">
+          <div class="timeline-mess">☕ Spilled filter coffee on the white bedsheet</div>
+          <div class="timeline-reaction">Soaked it in lemon water at 6 AM before anyone woke up. <span class="quote">"You're an adult. How."</span></div>
+        </div>
+      </div>
+
+      <div class="timeline-item reveal">
+        <span class="timeline-age">Now</span>
+        <div class="timeline-content">
+          <div class="timeline-mess">🏠 Still sweeps and mops every single day — manually</div>
+          <div class="timeline-reaction">Refuses help. <span class="quote">"The broom knows my hand. Your sweeping misses corners."</span> She deserves a robot that gets the corners. 🤖</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider reveal">● ● ●</div>
+
+  <!-- ═══ THE COMMENT ═══ -->
+  <section class="reveal">
+    <span class="section-label">💬 The Comment Drop</span>
+
+    <div class="comment-section">
+      <div class="comment-header">
+        <div class="comment-avatar">P</div>
+        <span class="comment-user">@ink__and__papers</span>
+        <span class="comment-badge">Contest Entry</span>
+      </div>
+      <div class="comment-body">
+My craziest memory with Amma? The Great Bournvita Disaster of 2004. 🍫🐄
+
+She'd just mopped the entire house. I decided to make "chocolate milk" unsupervised. Bournvita powder everywhere — counter, floor, somehow inside the gas burner. Milk boiled over. I walked through it all with wet feet, leaving a sticky brown trail from kitchen to hall.
+
+She came out, hair still wet, looked at her freshly mopped floor now covered in Bournvita footprints, and said: "Did a cow fight a chocolate factory in my kitchen?" 😂
+
+She didn't yell. She just re-mopped the entire house. Again. Without a single complaint.
+
+That's what moms do — they clean up every mess and never send you an invoice. This Mother's Day, she deserves a home that finally cleans itself. 🤖❤️
+
+Following <span class="tag">@ilife.india</span> ✅
+Reposted to story ✅
+
+#ilife #giveaway #mothersday #mothers
+      </div>
+      <div class="comment-hashtags">
+#ILIFEIndia #RobotVacuum #MothersDay #GiveawayAlert #BournvitaDisaster #ChennaiMom #MomDeservesRest #CleanHomeForAmma #ReturnTheFavour
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ CTA ═══ -->
+  <section class="reveal" style="padding-bottom:2rem;">
+    <div class="cta-card">
+      <h2>🤖 Pick Me, ILIFE!</h2>
+      <p>I confessed a 20-year-old Bournvita crime and built an entire website about my mom's cleaning legacy. Best story? I think this qualifies.</p>
+      <a href="https://instagram.com/ilife.india" target="_blank" class="cta-btn">Visit @ilife.india →</a>
+      <div class="cta-sub">Best story wins! Winners announced Monday 🎁</div>
+    </div>
+  </section>
+
+</div>
+
+<!-- IG Bottom -->
+<div class="ig-bottom">✨ Made with love by <a href="https://instagram.com/ink__and__papers" target="_blank">@ink__and__papers</a> ✨</div>
+
+<!-- Footer -->
+<div class="footer-main">
+  <a href="https://instagram.com/ink__and__papers" target="_blank" class="ig-link">📸 @ink__and__papers</a>
+  <div class="made">crafted with love & Bournvita footprints 🍫</div>
+</div>
+
+<script>
+const revealEls = document.querySelectorAll('.reveal');
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach((entry, i) => {
+    if (entry.isIntersecting) {
+      setTimeout(() => entry.target.classList.add('visible'), i * 100);
+      observer.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.15 });
+revealEls.forEach(el => observer.observe(el));
+</script>
+</body>
+</html>
